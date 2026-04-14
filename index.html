@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Business Model Canvas — Prayers</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #f5f4f0;
+    color: #1a1a18;
+    padding: 2rem;
+    min-height: 100vh;
+  }
+  .bmc { max-width: 1100px; margin: 0 auto; }
+  .bmc-header {
+    display: flex; align-items: baseline; gap: 12px; margin-bottom: 16px;
+  }
+  .bmc-header h1 { font-size: 20px; font-weight: 500; }
+  .bmc-header span { font-size: 13px; color: #73726c; }
+
+  .bmc-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 8px;
+  }
+  .bmc-cell {
+    background: #ffffff;
+    border: 0.5px solid #d3d1c7;
+    border-radius: 8px;
+    padding: 12px 14px;
+    min-height: 180px;
+  }
+  .bmc-cell.tall { min-height: 360px; }
+  .bmc-title {
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: #5f5e5a;
+    margin-bottom: 10px;
+    padding-bottom: 7px;
+    border-bottom: 0.5px solid #d3d1c7;
+  }
+  .bmc-list { list-style: none; }
+  .bmc-list li {
+    font-size: 12px;
+    color: #444441;
+    line-height: 1.6;
+    padding: 4px 0;
+    border-bottom: 0.5px solid #ebebeb;
+    display: flex;
+    gap: 7px;
+    align-items: flex-start;
+  }
+  .bmc-list li:last-child { border-bottom: none; }
+  .dot {
+    width: 6px; height: 6px; border-radius: 50%;
+    flex-shrink: 0; margin-top: 5px;
+  }
+  .accent-purple { border-top: 3px solid #7F77DD; }
+  .accent-teal   { border-top: 3px solid #1D9E75; }
+  .accent-amber  { border-top: 3px solid #BA7517; }
+  .accent-coral  { border-top: 3px solid #D85A30; }
+  .accent-blue   { border-top: 3px solid #378ADD; }
+  .accent-pink   { border-top: 3px solid #D4537E; }
+  .accent-green  { border-top: 3px solid #639922; }
+
+  .bmc-footer {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px;
+  }
+  .bmc-footer .bmc-cell { min-height: auto; }
+  .two-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 16px; }
+
+  .tagline {
+    margin-top: 14px; padding: 9px 12px;
+    background: #f5f4f0; border-radius: 6px;
+    font-size: 12px; color: #73726c;
+    font-style: italic; text-align: center;
+  }
+  strong.sub { font-size: 12px; font-weight: 600; color: #2c2c2a; }
+
+  @media print {
+    body { background: white; padding: 1rem; }
+    .bmc-cell { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="bmc">
+  <div class="bmc-header">
+    <h1>Business Model Canvas</h1>
+    <span>Prayers — Plataforma digital de fe</span>
+  </div>
+
+  <div class="bmc-grid">
+
+    <!-- Socios clave -->
+    <div class="bmc-cell tall accent-purple" style="grid-row: 1 / 3;">
+      <p class="bmc-title">🤝 Socios clave</p>
+      <ul class="bmc-list">
+        <li><span class="dot" style="background:#7F77DD;"></span>Congregaciones y líderes religiosos (embajadores de la plataforma)</li>
+        <li><span class="dot" style="background:#7F77DD;"></span>Proveedores de infraestructura cloud (AWS, Google Cloud)</li>
+        <li><span class="dot" style="background:#7F77DD;"></span>Pasarelas de pago (Stripe, PayPal)</li>
+        <li><span class="dot" style="background:#7F77DD;"></span>Fabricantes de equipos de streaming</li>
+        <li><span class="dot" style="background:#7F77DD;"></span>CDN para distribución de vídeo global</li>
+        <li><span class="dot" style="background:#7F77DD;"></span>Organizaciones interreligiosas y ONGs espirituales</li>
+        <li><span class="dot" style="background:#7F77DD;"></span>Agencias de marketing digital especializadas en fe</li>
+      </ul>
+    </div>
+
+    <!-- Actividades clave -->
+    <div class="bmc-cell accent-teal" style="grid-row: 1;">
+      <p class="bmc-title">⚙️ Actividades clave</p>
+      <ul class="bmc-list">
+        <li><span class="dot" style="background:#1D9E75;"></span>Desarrollo y mantenimiento de la plataforma (UX/UI, app, web)</li>
+        <li><span class="dot" style="background:#1D9E75;"></span>Gestión de infraestructura de streaming en la nube</li>
+        <li><span class="dot" style="background:#1D9E75;"></span>Moderación de comunidades y contenidos</li>
+        <li><span class="dot" style="background:#1D9E75;"></span>Captación de congregaciones y usuarios</li>
+        <li><span class="dot" style="background:#1D9E75;"></span>Operación del marketplace</li>
+      </ul>
+    </div>
+
+    <!-- Propuesta de valor -->
+    <div class="bmc-cell tall accent-coral" style="grid-row: 1 / 3; grid-column: 3;">
+      <p class="bmc-title">💎 Propuesta de valor</p>
+      <ul class="bmc-list">
+        <li><span class="dot" style="background:#D85A30;"></span>Único ecosistema digital multirreligioso e inclusivo</li>
+        <li><span class="dot" style="background:#D85A30;"></span>Red social + streaming + eventos híbridos + marketplace en un solo entorno</li>
+        <li><span class="dot" style="background:#D85A30;"></span>Espacios digitales de fe personalizados para congregaciones</li>
+        <li><span class="dot" style="background:#D85A30;"></span>Orientación por intereses con IA para conectar usuarios con comunidades afines</li>
+        <li><span class="dot" style="background:#D85A30;"></span>Alternativa especializada a YouTube / Facebook sin publicidad intrusiva</li>
+        <li><span class="dot" style="background:#D85A30;"></span>Herramienta nativa para el mercado hispanohablante y europeo</li>
+        <li><span class="dot" style="background:#D85A30;"></span>Modelo freemium accesible para comunidades pequeñas</li>
+      </ul>
+      <div class="tagline">"Fe conectada. Comunidad viva."</div>
+    </div>
+
+    <!-- Relación con clientes -->
+    <div class="bmc-cell accent-blue" style="grid-row: 1;">
+      <p class="bmc-title">💬 Relación con clientes</p>
+      <ul class="bmc-list">
+        <li><span class="dot" style="background:#378ADD;"></span>Onboarding guiado con cuestionario de intereses</li>
+        <li><span class="dot" style="background:#378ADD;"></span>Soporte técnico 24/7 vía chatbot e IA</li>
+        <li><span class="dot" style="background:#378ADD;"></span>Notificaciones y recomendaciones personalizadas</li>
+        <li><span class="dot" style="background:#378ADD;"></span>Comunidad self-service con foros y guías</li>
+        <li><span class="dot" style="background:#378ADD;"></span>CRM para fidelización de congregaciones</li>
+      </ul>
+    </div>
+
+    <!-- Segmentos de clientes -->
+    <div class="bmc-cell tall accent-pink" style="grid-row: 1 / 3;">
+      <p class="bmc-title">👥 Segmentos de clientes</p>
+      <ul class="bmc-list">
+        <li><span class="dot" style="background:#D4537E;"></span><strong class="sub">Individuos creyentes</strong> — personas que buscan comunidad espiritual online</li>
+        <li><span class="dot" style="background:#D4537E;"></span><strong class="sub">Congregaciones pequeñas</strong> — iglesias, mezquitas, sinagogas, templos sin presencia digital</li>
+        <li><span class="dot" style="background:#D4537E;"></span><strong class="sub">Comunidades medianas y grandes</strong> — con necesidad de streaming y gestión de eventos</li>
+        <li><span class="dot" style="background:#D4537E;"></span><strong class="sub">Jóvenes espirituales</strong> — usuarios familiarizados con redes sociales que buscan un espacio de fe</li>
+        <li><span class="dot" style="background:#D4537E;"></span><strong class="sub">Vendedores del marketplace</strong> — artesanos y negocios de productos religiosos y espirituales</li>
+        <li><span class="dot" style="background:#D4537E;"></span><strong class="sub">Organizaciones interreligiosas</strong> — ONGs, fundaciones y grupos ecuménicos</li>
+      </ul>
+    </div>
+
+    <!-- Recursos clave -->
+    <div class="bmc-cell accent-teal" style="grid-row: 2;">
+      <p class="bmc-title">🏗️ Recursos clave</p>
+      <ul class="bmc-list">
+        <li><span class="dot" style="background:#1D9E75;"></span>Plataforma tecnológica escalable en la nube</li>
+        <li><span class="dot" style="background:#1D9E75;"></span>Algoritmo de recomendación y agente de IA</li>
+        <li><span class="dot" style="background:#1D9E75;"></span>Equipo de desarrollo e ingeniería</li>
+        <li><span class="dot" style="background:#1D9E75;"></span>Base de datos de usuarios y comunidades</li>
+        <li><span class="dot" style="background:#1D9E75;"></span>Marca multirreligiosa e inclusiva</li>
+      </ul>
+    </div>
+
+    <!-- Canales -->
+    <div class="bmc-cell accent-blue" style="grid-row: 2;">
+      <p class="bmc-title">📡 Canales</p>
+      <ul class="bmc-list">
+        <li><span class="dot" style="background:#378ADD;"></span>App móvil (iOS y Android)</li>
+        <li><span class="dot" style="background:#378ADD;"></span>Plataforma web</li>
+        <li><span class="dot" style="background:#378ADD;"></span>Redes sociales y contenido orgánico (Reels, TikTok, SEO)</li>
+        <li><span class="dot" style="background:#378ADD;"></span>Contacto directo con líderes religiosos</li>
+        <li><span class="dot" style="background:#378ADD;"></span>Ferias y eventos de comunidades espirituales</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Footer: costes e ingresos -->
+  <div class="bmc-footer">
+    <div class="bmc-cell accent-amber">
+      <p class="bmc-title">💸 Estructura de costes</p>
+      <div class="two-cols">
+        <ul class="bmc-list">
+          <li><span class="dot" style="background:#BA7517;"></span>Infraestructura cloud y CDN</li>
+          <li><span class="dot" style="background:#BA7517;"></span>Desarrollo y mantenimiento de la plataforma</li>
+          <li><span class="dot" style="background:#BA7517;"></span>Equipo técnico y atención al cliente</li>
+        </ul>
+        <ul class="bmc-list">
+          <li><span class="dot" style="background:#BA7517;"></span>Marketing y captación de usuarios</li>
+          <li><span class="dot" style="background:#BA7517;"></span>Licencias de software (streaming, pagos, CRM)</li>
+          <li><span class="dot" style="background:#BA7517;"></span>Cumplimiento legal y seguridad (RGPD)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="bmc-cell accent-green">
+      <p class="bmc-title">💰 Fuentes de ingresos</p>
+      <div class="two-cols">
+        <ul class="bmc-list">
+          <li><span class="dot" style="background:#639922;"></span>Suscripciones premium para congregaciones (streaming, herramientas avanzadas)</li>
+          <li><span class="dot" style="background:#639922;"></span>Comisiones por ventas en el marketplace</li>
+        </ul>
+        <ul class="bmc-list">
+          <li><span class="dot" style="background:#639922;"></span>Publicidad nativa segmentada por fe e intereses</li>
+          <li><span class="dot" style="background:#639922;"></span>Servicios premium de usuarios individuales</li>
+          <li><span class="dot" style="background:#639922;"></span>Pack de equipos de streaming (hardware opcional)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
